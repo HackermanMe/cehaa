@@ -160,20 +160,22 @@ JAMENDO_CLIENT_ID=votre_client_id_jamendo
 
 ### Page d'accueil
 <!-- Insérez une capture d'écran de la page d'accueil -->
-![Page d'accueil](assets/photo_16_2025-02-27_11-23-26.jpg)
+<img src="assets/photo_16_2025-02-27_11-23-26.jpg" width="300" alt="Page d'accueil">
 
 ### Profil
 <!-- Insérez une capture d'écran du profil -->
-![Page profil](assets/photo_12_2025-02-27_11-23-26.jpg)
+<img src="assets/photo_12_2025-02-27_11-23-26.jpg" width="300" alt="Page profil">
 
 ### Autres pages
 <!-- Insérez une capture d'écran de la page découverte -->
-![Autres pages](assets/photo_10_2025-02-27_11-23-26.jpg)
-![Autres pages](assets/photo_13_2025-02-27_11-23-26.jpg)
-![Autres pages](assets/photo_15_2025-02-27_11-23-26.jpg)
-![Autres pages](assets/photo_17_2025-02-27_11-23-26.jpg)
-![Autres pages](assets/photo_18_2025-02-27_11-23-26.jpg)
-![Autres pages](assets/photo_19_2025-02-27_11-23-26.jpg)
+<div style="display: flex; flex-wrap: wrap; gap: 10px;">
+    <img src="assets/photo_10_2025-02-27_11-23-26.jpg" width="250" alt="Autres pages">
+    <img src="assets/photo_13_2025-02-27_11-23-26.jpg" width="250" alt="Autres pages">
+    <img src="assets/photo_15_2025-02-27_11-23-26.jpg" width="250" alt="Autres pages">
+    <img src="assets/photo_17_2025-02-27_11-23-26.jpg" width="250" alt="Autres pages">
+    <img src="assets/photo_18_2025-02-27_11-23-26.jpg" width="250" alt="Autres pages">
+    <img src="assets/photo_19_2025-02-27_11-23-26.jpg" width="250" alt="Autres pages">
+</div>
 
 ## 🤝 Contribution
 
