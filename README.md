@@ -1,7 +1,9 @@
 # CEHAA - Application de Streaming Musical
 
-![Login](assets/photo_3_2025-02-27_11-23-26.jpg) <!-- Insérez votre logo ici -->
-![Register](assets/photo_9_2025-02-27_11-23-26.jpg) <!-- Insérez votre logo ici -->
+<div style="display: flex; justify-content: space-between; margin-bottom: 20px">
+    <img src="assets/photo_3_2025-02-27_11-23-26.jpg" width="45%" alt="Login" />
+    <img src="assets/photo_9_2025-02-27_11-23-26.jpg" width="45%" alt="Register" />
+</div>
 
 ## 📱 Présentation
 
@@ -15,9 +17,10 @@ CEHAA est une application mobile de streaming musical développée avec Flutter.
 - Mode répétition et lecture aléatoire
 - Gestion de la file d'attente
 
-<!-- Insérez une capture d'écran du lecteur musical -->
-![Player](assets/photo_1_2025-02-27_11-23-26.jpg)
-![Lyrics](assets/photo_14_2025-02-27_11-23-26.jpg)
+<div style="display: flex; justify-content: space-between; margin: 20px 0">
+    <img src="assets/photo_1_2025-02-27_11-23-26.jpg" width="45%" alt="Player" />
+    <img src="assets/photo_14_2025-02-27_11-23-26.jpg" width="45%" alt="Lyrics" />
+</div>
 
 ### 🎨 Interface Artiste
 - Biographie des artistes
@@ -25,8 +28,9 @@ CEHAA est une application mobile de streaming musical développée avec Flutter.
 - Statistiques (nombre de fans, albums)
 - Dernières sorties
 
-<!-- Insérez une capture d'écran de la page artiste -->
-![Page artiste](assets/photo_5_2025-02-27_11-23-26.jpg)
+<div style="text-align: center; margin: 20px 0">
+    <img src="assets/photo_5_2025-02-27_11-23-26.jpg" width="60%" alt="Page artiste" />
+</div>
 
 ### 📚 Bibliothèque
 - Gestion des playlists
@@ -34,18 +38,20 @@ CEHAA est une application mobile de streaming musical développée avec Flutter.
 - Historique d'écoute
 - Recommandations personnalisées
 
-<!-- Insérez une capture d'écran de la bibliothèque -->
-![Bibliothèque musicale de l'album](assets/photo_8_2025-02-27_11-23-26.jpg)
+<div style="text-align: center; margin: 20px 0">
+    <img src="assets/photo_8_2025-02-27_11-23-26.jpg" width="60%" alt="Bibliothèque musicale de l'album" />
+</div>
 
 ### 🔍 Recherche
 - Recherche par titre, artiste ou album
 - Filtres de recherche avancés
 - Suggestions en temps réel
 
-<!-- Insérez une capture d'écran de la recherche -->
-![Interface de recherche](assets/photo_6_2025-02-27_11-23-26.jpg)
-![Interface de recherche](assets/photo_7_2025-02-27_11-23-26.jpg)
-![Interface de recherche](assets/photo_11_2025-02-27_11-23-26.jpg)
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; margin: 20px 0">
+    <img src="assets/photo_6_2025-02-27_11-23-26.jpg" width="30%" alt="Interface de recherche 1" />
+    <img src="assets/photo_7_2025-02-27_11-23-26.jpg" width="30%" alt="Interface de recherche 2" />
+    <img src="assets/photo_11_2025-02-27_11-23-26.jpg" width="30%" alt="Interface de recherche 3" />
+</div>
 
 ## 🛠 Architecture du Projet
 
@@ -127,7 +133,6 @@ samples, guidance on mobile development, and a full API reference.
 ## 📥 Installation
 
 1. Clonez le repository :
-
 ```bash
 git clone https://gitlab.com/HackermanMe1/cehaa.git
 ```
