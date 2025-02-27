@@ -1,6 +1,7 @@
 # CEHAA - Application de Streaming Musical
 
-![Logo de l'application](assets/images/logo.png) <!-- Insérez votre logo ici -->
+![Login](assets/photo_3_2025-02-27_11-23-26.jpg) <!-- Insérez votre logo ici -->
+![Register](assets/photo_9_2025-02-27_11-23-26.jpg) <!-- Insérez votre logo ici -->
 
 ## 📱 Présentation
 
@@ -15,7 +16,8 @@ CEHAA est une application mobile de streaming musical développée avec Flutter.
 - Gestion de la file d'attente
 
 <!-- Insérez une capture d'écran du lecteur musical -->
-![Interface du lecteur](screenshots/player_screen.png)
+![Player](assets/photo_1_2025-02-27_11-23-26.jpg)
+![Lyrics](assets/photo_14_2025-02-27_11-23-26.jpg)
 
 ### 🎨 Interface Artiste
 - Biographie des artistes
@@ -24,7 +26,7 @@ CEHAA est une application mobile de streaming musical développée avec Flutter.
 - Dernières sorties
 
 <!-- Insérez une capture d'écran de la page artiste -->
-![Page artiste](screenshots/artist_screen.png)
+![Page artiste](assets/photo_5_2025-02-27_11-23-26.jpg)
 
 ### 📚 Bibliothèque
 - Gestion des playlists
@@ -33,7 +35,7 @@ CEHAA est une application mobile de streaming musical développée avec Flutter.
 - Recommandations personnalisées
 
 <!-- Insérez une capture d'écran de la bibliothèque -->
-![Bibliothèque musicale](screenshots/library_screen.png)
+![Bibliothèque musicale de l'album](assets/photo_8_2025-02-27_11-23-26.jpg)
 
 ### 🔍 Recherche
 - Recherche par titre, artiste ou album
@@ -41,7 +43,9 @@ CEHAA est une application mobile de streaming musical développée avec Flutter.
 - Suggestions en temps réel
 
 <!-- Insérez une capture d'écran de la recherche -->
-![Interface de recherche](screenshots/search_screen.png)
+![Interface de recherche](assets/photo_6_2025-02-27_11-23-26.jpg)
+![Interface de recherche](assets/photo_7_2025-02-27_11-23-26.jpg)
+![Interface de recherche](assets/photo_11_2025-02-27_11-23-26.jpg)
 
 ## 🛠 Architecture du Projet
 
@@ -71,6 +75,10 @@ samples, guidance on mobile development, and a full API reference.
 ### APIs Musicales Principales
 
 #### 1. Deezer API
+-**Prérequis**:
+- Créer un compte sur Deezer Developer(https://developers.deezer.com/login)
+- Accéder à l'API(https://developers.deezer.com/api)
+- Créer une application et obtenir une clé API (optionnel)
 - **URL**: https://api.deezer.com
 - **Fonctionnalités**:
   - Recherche de musique, artistes et albums
@@ -78,7 +86,8 @@ samples, guidance on mobile development, and a full API reference.
   - Obtention des albums et des pistes
   - Lecture des aperçus audio
 
-#### 2. Jamendo API 
+#### 2. Jamendo API
+- **documentation**: https://developer.jamendo.com/v3.0/docs
 - **URL**: https://api.jamendo.com/v3.0
 - **Fonctionnalités**:
   - Accès à la musique libre de droits
@@ -89,6 +98,7 @@ samples, guidance on mobile development, and a full API reference.
 ### APIs Complémentaires
 
 #### 3. API de Paroles (Lyrics.ovh)
+- **documentation**: http://docs.lyricsovh.apiary.io/
 - **URL**: https://api.lyrics.ovh/v1
 - **Fonctionnalités**:
   - Récupération des paroles de chansons
@@ -119,7 +129,7 @@ samples, guidance on mobile development, and a full API reference.
 1. Clonez le repository :
 
 ```bash
-git clone https://github.com/votre-username/cehaa.git
+git clone https://gitlab.com/HackermanMe1/cehaa.git
 ```
 
 2. Installez les dépendances :
@@ -132,7 +142,7 @@ flutter pub get
 flutter run
 ```
 
-## ⚙️ Configuration
+## ⚙️ Configuration (bonne pratique)
 
 1. Créez un fichier `.env` à la racine du projet
 2. Ajoutez vos clés d'API :
@@ -145,15 +155,20 @@ JAMENDO_CLIENT_ID=votre_client_id_jamendo
 
 ### Page d'accueil
 <!-- Insérez une capture d'écran de la page d'accueil -->
-![Page d'accueil](screenshots/home_screen.png)
-
-### Découverte
-<!-- Insérez une capture d'écran de la page découverte -->
-![Page découverte](screenshots/discover_screen.png)
+![Page d'accueil](assets/photo_16_2025-02-27_11-23-26.jpg)
 
 ### Profil
 <!-- Insérez une capture d'écran du profil -->
-![Page profil](screenshots/profile_screen.png)
+![Page profil](assets/photo_12_2025-02-27_11-23-26.jpg)
+
+### Autres pages
+<!-- Insérez une capture d'écran de la page découverte -->
+![Autres pages](assets/photo_10_2025-02-27_11-23-26.jpg)
+![Autres pages](assets/photo_13_2025-02-27_11-23-26.jpg)
+![Autres pages](assets/photo_15_2025-02-27_11-23-26.jpg)
+![Autres pages](assets/photo_17_2025-02-27_11-23-26.jpg)
+![Autres pages](assets/photo_18_2025-02-27_11-23-26.jpg)
+![Autres pages](assets/photo_19_2025-02-27_11-23-26.jpg)
 
 ## 🤝 Contribution
 
@@ -170,13 +185,18 @@ Ce projet est sous licence MIT - voir le fichier [LICENSE.md](LICENSE.md) pour p
 
 ## 👥 Auteurs
 
-- **Votre Nom** - *Développement initial* - [Votre GitHub](https://github.com/votre-username)
+- **Giles Junior BANKA** - *Développement initial* - (https://github.com/HackermanMe)
 
 ## 🙏 Remerciements
 
+- **M. ASSOU Yao Mokpokpo** - *Formateur*
 - Flutter team pour le framework
 - Les différentes APIs utilisées
 - La communauté Flutter pour son support
+- La communauté Deezer pour leur API
+- La communauté Jamendo pour leur API
+- La communauté MusicBrainz pour leur API
+- La communauté Lyrics.ovh pour leur API
 
 ---
 
